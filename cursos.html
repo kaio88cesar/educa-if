@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Cursos — EducaIF</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-icon">🎓</span><span>EducaIF</span></a>
+      <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="cursos.html" class="active">Cursos</a></li>
+          <li><a href="sobre.html">Sobre & Contato</a></li>
+          <li><a href="cadastro-aluno.html">Sou Aluno</a></li>
+          <li><a href="cadastro-instrutor.html">Sou Instrutor</a></li>
+          <li><a href="login.html" class="btn btn-primary" style="color:#fff;">Entrar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" style="padding:40px 0;">
+    <div class="container">
+      <h1>Seu próximo passo começa aqui</h1>
+      <p>Filtre por área, nível ou investimento e encontre o curso ideal.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container catalog-layout">
+      <!-- Sidebar de Filtros -->
+      <aside class="filters-box">
+        <h3 style="margin-bottom:16px;">Filtros</h3>
+        <div class="filter-group">
+          <h4>Categoria</h4>
+          <label><input type="radio" name="area" value="Todas" checked> Todas as áreas (6)</label>
+          <label><input type="radio" name="area" value="Design"> Design (2)</label>
+          <label><input type="radio" name="area" value="Tecnologia"> Tecnologia (2)</label>
+          <label><input type="radio" name="area" value="Negócios"> Negócios (2)</label>
+        </div>
+        <div class="filter-group">
+          <h4>Nível</h4>
+          <label><input type="radio" name="nivel" value="Todos" checked> Todos os níveis</label>
+          <label><input type="radio" name="nivel" value="Iniciante"> Iniciante</label>
+          <label><input type="radio" name="nivel" value="Intermediário"> Intermediário</label>
+        </div>
+        <div class="filter-group">
+          <h4>Investimento</h4>
+          <label><input type="radio" name="preco" value="Todos" checked> Todos os valores</label>
+          <label><input type="radio" name="preco" value="ate200"> Até R$ 200</label>
+          <label><input type="radio" name="preco" value="acima200"> Acima de R$ 200</label>
+        </div>
+      </aside>
+
+      <!-- Busca e Grade de Cursos -->
+      <div>
+        <div class="search-bar">
+          <input type="text" id="busca-curso" class="input-field" placeholder="Busque aqui por curso ou assunto...">
+        </div>
+        <div id="lista-cursos-catalogo" class="grid-2"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>EducaIF — Todos os direitos reservados</span>
+        <span id="identificacao-aluno">Desenvolvido por Kaio Cesar Pereira</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/dados.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
