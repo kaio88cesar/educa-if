@@ -1,1 +1,73 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalhes do Curso — EducaIF</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-icon">🎓</span><span>EducaIF</span></a>
+      <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="cursos.html" class="active">Cursos</a></li>
+          <li><a href="sobre.html">Sobre & Contato</a></li>
+          <li><a href="cadastro-aluno.html">Sou Aluno</a></li>
+          <li><a href="cadastro-instrutor.html">Sou Instrutor</a></li>
+          <li><a href="login.html" class="btn btn-primary" style="color:#fff;">Entrar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="course-hero">
+    <div class="container">
+      <span id="curso-area" class="badge badge-primary">EducaIF / Tecnologia</span>
+      <h1 id="curso-titulo">Sistemas de Informação e UX Design</h1>
+      <p id="curso-meta" style="color:#E7E7E7;">Iniciante • 32 horas • 4 módulos • Certificado</p>
+    </div>
+  </section>
+
+  <section class="section" id="detalhe-curso-container">
+    <div class="container course-layout">
+      <div>
+        <h2>Sobre o curso</h2>
+        <p id="curso-resumo" style="margin:16px 0 32px;"></p>
+
+        <h2 style="margin-bottom:16px;">O que você vai aprender?</h2>
+        <div id="curso-modulos"></div>
+
+        <div class="card" style="margin-top:32px; padding:24px;">
+          <h3>Professor(a): <span id="curso-instrutor"></span></h3>
+          <p id="curso-bio" style="margin-top:8px;"></p>
+        </div>
+      </div>
+
+      <aside class="enroll-card">
+        <span class="badge badge-secondary">Acesso por 12 meses</span>
+        <div class="price-tag" id="curso-preco" style="margin:16px 0 4px;">R$ 249</div>
+        <p style="font-size:14px; margin-bottom:20px;">Pagamento único com certificado incluso.</p>
+        <button onclick="matricularCurso()" class="btn btn-primary" style="width:100%;">Quero me matricular +</button>
+        <div id="msg-matricula" class="alert-box alert-success"></div>
+      </aside>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>EducaIF — Todos os direitos reservados</span>
+        <span id="identificacao-aluno">Desenvolvido por Kaio Cesar Pereira</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="dados.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
