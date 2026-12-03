@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar — EducaIF</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-icon">🎓</span><span>EducaIF</span></a>
+      <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="cursos.html">Cursos</a></li>
+          <li><a href="sobre.html">Sobre & Contato</a></li>
+          <li><a href="cadastro-aluno.html">Sou Aluno</a></li>
+          <li><a href="cadastro-instrutor.html">Sou Instrutor</a></li>
+          <li><a href="login.html" class="btn btn-primary" style="color:#fff;">Entrar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="auth-wrapper">
+      <h2 style="text-align:center; margin-bottom:20px;">Entrar no EducaIF</h2>
+
+      <div class="role-tabs">
+        <button type="button" id="tab-aluno" class="btn btn-secondary" onclick="selecionarPerfilLogin('Aluno')">Aluno</button>
+        <button type="button" id="tab-instrutor" class="btn btn-outline" onclick="selecionarPerfilLogin('Instrutor')">Instrutor</button>
+      </div>
+
+      <form onsubmit="realizarLogin(event)">
+        <input type="hidden" id="perfil-selecionado" value="Aluno">
+        <div class="form-group">
+          <label for="login-email">Email:</label>
+          <input type="email" id="login-email" class="input-field" required placeholder="seuemail@educaif.edu.br">
+        </div>
+        <div class="form-group">
+          <label for="login-senha">Senha:</label>
+          <input type="password" id="login-senha" class="input-field" required placeholder="••••••••">
+        </div>
+        <button type="submit" class="btn btn-success" style="width:100%; margin-top:8px;">Entrar</button>
+      </form>
+
+      <div id="alerta-login" class="alert-box alert-success"></div>
+
+      <div style="margin-top:24px; text-align:center; font-size:14px; border-top:1px solid var(--light); padding-top:16px;">
+        <p style="margin-bottom:8px;">Ainda não tem conta?</p>
+        <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+          <a href="cadastro-aluno.html" style="color:var(--secondary); font-weight:700;">Cadastrar como Aluno</a>
+          <span>•</span>
+          <a href="cadastro-instrutor.html" style="color:var(--primary); font-weight:700;">Cadastrar como Instrutor</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>EducaIF — Todos os direitos reservados</span>
+        <span id="identificacao-aluno">Desenvolvido por Kaio Cesar Pereira</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
