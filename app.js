@@ -1,4 +1,4 @@
-/* Autor: Kaio Cesar Pereira | Projeto: EducaIF | 02/12/2026 */
+
 
 document.addEventListener("DOMContentLoaded", () => {
   iniciarMenuMobile();
