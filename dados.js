@@ -1,4 +1,4 @@
-/* Autor: Kaio Cesar Pereira | Projeto: EducaIF | 02/12/2026 */
+
 const CURSOS_EDUCAIF = [
   {
     id: 1,
